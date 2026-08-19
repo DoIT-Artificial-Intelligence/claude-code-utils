@@ -3,4 +3,8 @@
     "type": "command",
     "command": "~/.claude/statusline.sh"
   }
+  // "statusLine": {
+  //   "type": "command",
+  //   "command": "pwsh -NoProfile -NonInteractive -File \"C:/Users/ray.bell/.claude/statusline.ps1\""
+  // }
 }
